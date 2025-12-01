@@ -1,6 +1,4 @@
-Perfect! Here's your updated README with your actual GitHub repository details:
 
-```markdown
 # Custom Cursor Mini Project 🖱️💀
 
 A simple yet visually striking web project featuring a custom skeleton middle finger cursor with a fire-themed background and glow effects.
@@ -25,7 +23,6 @@ This mini project demonstrates how to create a personalized cursor for web pages
 
 ## 📂 Project Structure
 
-```
 custom-skeleton-cursor/
 │
 ├── index.html
@@ -33,19 +30,19 @@ custom-skeleton-cursor/
 ├── script.js
 ├── istockphoto-1409089858-612x612-removebg-preview.png  # Cursor image
 └── fantasy-style-character-fire.jpg                      # Background image
-```
+
 
 ## 🚀 How to Run
 
 1. Clone this repository:
-```bash
+
 git clone https://github.com/chaitanya-218/custom-skeleton-cursor.git
-```
+
 
 2. Navigate to the project directory:
-```bash
+
 cd custom-skeleton-cursor
-```
+
 
 3. Open `index.html` in your web browser
 
@@ -73,10 +70,10 @@ Replace `istockphoto-1409089858-612x612-removebg-preview.png` with your own imag
 
 ### Modify Glow Color
 Edit the `filter` property in `style.css`:
-```css
+
 filter: drop-shadow(0 0 8px rgba(255, 106, 0, 0.8))
         drop-shadow(0 0 15px rgba(255, 100, 0, 0.5));
-```
+
 
 ### Change Background
 Replace `fantasy-style-character-fire.jpg` with your preferred background image
@@ -84,9 +81,6 @@ Replace `fantasy-style-character-fire.jpg` with your preferred background image
 ### Adjust Cursor Size
 Modify the `height` and `width` properties in the `img` CSS selector
 
-## 📸 Preview
-
-![Project Preview](preview.png) <!-- Add a screenshot of your project -->
 
 ## 🤝 Contributing
 
