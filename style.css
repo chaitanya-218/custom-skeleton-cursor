@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    cursor: none;
+}
+
+body{
+    background-image: url(./fantasy-style-character-fire.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+img{
+    position: fixed;
+    height: 60px;
+    width: 50px;
+    rotate: -20deg;
+    transform: translate(-50%, -50%);
+
+    filter: drop-shadow(0 0 8px rgba(255, 106, 0, 0.8))
+    drop-shadow(0 0 15px rgba(255, 100, 0, 0.5));
+}
+
